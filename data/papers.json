@@ -5272,5 +5272,70 @@
     "citation_source": "Semantic Scholar",
     "citation_checked_date": "2026-12-12",
     "contradicting_papers": []
+  },
+  {
+    "id": "natmed-2026-mucosal-car-t-expansion-cytotoxicity-bcma-enterocolitis",
+    "title": "Expansion and cytotoxicity of mucosal CAR+ T cells in enterocolitis associated with BCMA CAR-T cell therapy",
+    "link": "https://doi.org/10.1038/s41591-026-04731-w",
+    "summary": "A rare but serious complication of BCMA-targeted CAR-T therapy for myeloma is severe gut inflammation (enterocolitis). This Nature Medicine study reports that CAR-T cells expand and kill cells in the intestinal lining of affected patients. Related work from MD Anderson found about 100-fold more persisting CAR-T cells in the blood of patients with the condition, pointing to CAR-T activity itself as the driver. The cohorts are small, so the findings are associative.",
+    "journal": "Nature Medicine",
+    "year": 2026,
+    "category": "cell_therapy",
+    "date_surfaced": "2026-12-13",
+    "retraction_status": "No retraction, correction or expression-of-concern notice found in Crossref update metadata for this DOI as of 2026-12-13; no PubPeer/Retraction Watch listing surfaced in searches.",
+    "citation_count": 1,
+    "citation_source": "Semantic Scholar",
+    "citation_checked_date": "2026-12-13",
+    "contradicting_papers": []
+  },
+  {
+    "id": "cell-2026-multimodal-evidence-bone-lymphatics-skeletal-repair",
+    "title": "Multimodal evidence for bone lymphatics in skeletal health and repair",
+    "link": "https://doi.org/10.1016/j.cell.2026.06.026",
+    "summary": "Whether bone contains its own lymphatic vessels, the drainage channels of the immune system, is actively disputed. This Cell paper uses several lines of evidence, including spatial gene-expression data and reanalysis of human cell datasets, to argue that lymphatic endothelial cells exist within bone and help drive repair after injury. If correct, they could become a target for improving fracture healing.",
+    "journal": "Cell",
+    "year": 2026,
+    "category": "regenerative_medicine",
+    "date_surfaced": "2026-12-13",
+    "retraction_status": "No retraction, correction or expression-of-concern notice found in Crossref update metadata as of 2026-12-13. Note: this paper is itself a response in an active dispute with a companion Cell paper (see contradicting_papers).",
+    "citation_count": 1,
+    "citation_source": "Semantic Scholar",
+    "citation_checked_date": "2026-12-13",
+    "contradicting_papers": [
+      {
+        "title": "Lymphatic vessels invade bone in disease but are absent in health and regeneration",
+        "link": "https://doi.org/10.1016/j.cell.2026.05.039"
+      }
+    ]
+  },
+  {
+    "id": "jama-2026-orforglipron-obstructive-sleep-apnea-attain-osa",
+    "title": "Orforglipron for Obstructive Sleep Apnea: Results From 2 Randomized Clinical Trials (ATTAIN-OSA)",
+    "link": "https://doi.org/10.1001/jama.2026.24080",
+    "summary": "Two 52-week, placebo-controlled phase 3 trials tested the once-daily oral GLP-1 drug orforglipron in adults with moderate-to-severe sleep apnea and overweight or obesity. Breathing interruptions fell by about 17-18 events per hour on the drug versus 4-5 on placebo, alongside roughly 10-11% weight loss. Gastrointestinal side effects were more common with the drug (about 68-71% versus 37%). Funded by Lilly.",
+    "journal": "JAMA",
+    "year": 2026,
+    "category": "clinical_trial",
+    "date_surfaced": "2026-12-13",
+    "retraction_status": "No retraction, correction or expression-of-concern notice found in Crossref update metadata for this DOI as of 2026-12-13; no PubPeer/Retraction Watch listing surfaced in searches.",
+    "citation_count": 2,
+    "citation_source": "Semantic Scholar",
+    "citation_checked_date": "2026-12-13",
+    "contradicting_papers": []
+  },
+  {
+    "id": "natneuro-2026-tau-pathology-lonely-nontraveling-slow-waves-memory",
+    "title": "Human tau pathology is associated with lonely, nontraveling slow waves linked to memory impairment",
+    "link": "https://doi.org/10.1038/s41593-026-02415-9",
+    "summary": "During deep sleep, slow brain waves normally sweep across the cortex and help consolidate memories. Using EEG and tau PET scans in older adults, researchers found that more tau buildup in frontal cortex was linked to 'lonely' slow waves that fail to travel, and that these were linked to worse overnight memory. The study is correlational and does not show that tau causes the wave changes.",
+    "journal": "Nature Neuroscience",
+    "year": 2026,
+    "category": "neuroscience",
+    "date_surfaced": "2026-12-13",
+    "retraction_status": "No retraction, correction or expression-of-concern notice found in Crossref update metadata for this DOI as of 2026-12-13; no PubPeer/Retraction Watch listing surfaced in searches.",
+    "citation_count": 1,
+    "citation_source": "Semantic Scholar",
+    "citation_checked_date": "2026-12-13",
+    "contradicting_papers": []
   }
 ]
