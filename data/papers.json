@@ -5337,5 +5337,70 @@
     "citation_source": "Semantic Scholar",
     "citation_checked_date": "2026-12-13",
     "contradicting_papers": []
+  },
+  {
+    "id": "lancet-2025-allogeneic-cd19-car-nk-systemic-lupus-erythematosus",
+    "title": "Efficacy and safety of allogeneic CD19 CAR NK-cell therapy in systemic lupus erythematosus: a case series in China",
+    "link": "https://doi.org/10.1016/S0140-6736(25)01671-X",
+    "summary": "In a first-in-human study, 18 adults with treatment-resistant lupus received off-the-shelf CAR natural killer cells engineered to wipe out B cells. Side effects were mild (one grade 1 cytokine release event, no neurotoxicity), and six of nine patients followed for over a year reached remission or low disease activity. It suggests NK cells could offer a cheaper, faster alternative to personalized CAR-T therapy, though the study is small, single-site and uncontrolled.",
+    "journal": "The Lancet",
+    "year": 2025,
+    "category": "cell_therapy",
+    "date_surfaced": "2026-12-16",
+    "retraction_status": "No retraction, correction or expression-of-concern notice found in PubMed record or via journal/publisher page and web search as of 2026-12-16 (Retraction Watch and PubPeer not directly queryable from this run; no entries surfaced in search).",
+    "citation_count": 54,
+    "citation_source": "Semantic Scholar",
+    "citation_checked_date": "2026-12-16",
+    "contradicting_papers": []
+  },
+  {
+    "id": "cellstemcell-2026-human-retinal-organoids-bridge-transected-optic-nerve-rat",
+    "title": "Human retinal organoids functionally bridge a transected optic nerve in a rat model",
+    "link": "https://doi.org/10.1016/j.stem.2026.04.020",
+    "summary": "Researchers transplanted lab-grown human retinal organoids into the gap of a completely cut optic nerve in adult rats. A month later the animals partly recovered pupil reflexes, visual brain signals and visually guided behavior, lasting at least three months, and tracing showed the graft physically linking eye and brain. It is an early proof of concept in rats, far from human use.",
+    "journal": "Cell Stem Cell",
+    "year": 2026,
+    "category": "regenerative_medicine",
+    "date_surfaced": "2026-12-16",
+    "retraction_status": "No retraction, correction or expression-of-concern notice found in PubMed record or via journal/publisher page and web search as of 2026-12-16 (Retraction Watch and PubPeer not directly queryable from this run; no entries surfaced in search).",
+    "citation_count": 4,
+    "citation_source": "Semantic Scholar",
+    "citation_checked_date": "2026-12-16",
+    "contradicting_papers": []
+  },
+  {
+    "id": "nejm-2026-nirmatrelvir-ritonavir-higher-risk-outpatients-panoramic-cantreatcovid",
+    "title": "Oral Nirmatrelvir-Ritonavir for Covid-19 in Higher-Risk Outpatients",
+    "link": "https://doi.org/10.1056/NEJMoa2502457",
+    "summary": "Two large open-label randomized platform trials (PANORAMIC in the UK and CanTreatCOVID in Canada) tested Paxlovid in mostly vaccinated higher-risk adults. Hospitalization or death was rare and not significantly reduced (0.8% vs 0.7% in PANORAMIC), but recovery was faster (median 14 vs 21 days in PANORAMIC). The results suggest the drug's benefit in today's vaccinated population is symptom recovery rather than preventing severe disease.",
+    "journal": "The New England Journal of Medicine",
+    "year": 2026,
+    "category": "clinical_trial",
+    "date_surfaced": "2026-12-16",
+    "retraction_status": "No retraction, correction or expression-of-concern notice found in PubMed record or via journal/publisher page and web search as of 2026-12-16 (Retraction Watch and PubPeer not directly queryable from this run; no entries surfaced in search).",
+    "citation_count": 12,
+    "citation_source": "Semantic Scholar",
+    "citation_checked_date": "2026-12-16",
+    "contradicting_papers": [
+      {
+        "title": "Oral Nirmatrelvir for High-Risk, Nonhospitalized Adults with Covid-19 (EPIC-HR)",
+        "link": "https://doi.org/10.1056/NEJMoa2118542"
+      }
+    ]
+  },
+  {
+    "id": "nature-2026-focal-white-matter-lesions-grey-matter-inflammation-synapse-loss",
+    "title": "Focal white matter lesions drive grey matter inflammation and synapse loss",
+    "link": "https://doi.org/10.1038/s41586-026-10414-w",
+    "summary": "White matter lesions are common in diseases like multiple sclerosis and dementia but were thought to be secondary to damage in grey matter. By creating a small lesion in a rat brain circuit, the authors show it triggers microglial activation and loss of synapses in connected grey matter, which reverses if myelin repair completes. The work points to myelin regeneration as a way to protect synapses, though it is based on an animal model.",
+    "journal": "Nature",
+    "year": 2026,
+    "category": "neuroscience",
+    "date_surfaced": "2026-12-16",
+    "retraction_status": "No retraction, correction or expression-of-concern notice found in PubMed record or via journal/publisher page and web search as of 2026-12-16 (Retraction Watch and PubPeer not directly queryable from this run; no entries surfaced in search).",
+    "citation_count": 4,
+    "citation_source": "Semantic Scholar",
+    "citation_checked_date": "2026-12-16",
+    "contradicting_papers": []
   }
 ]
